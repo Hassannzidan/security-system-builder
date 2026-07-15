@@ -8,6 +8,63 @@ repo is a pnpm-workspaces monorepo: a React + Vite web app (`apps/web`), a small
 Express + TypeScript API that serves the product catalog as JSON (`apps/api`), and
 a shared types/enums/constants package consumed by both (`packages/shared`).
 
+Built as a production-oriented frontend architecture exercise rather than only a
+pixel-perfect UI recreation.
+
+## Preview
+
+### Desktop
+
+![Desktop view](assets/previews/large-screens-view.gif)
+
+### Medium Screens
+
+![Medium screens view](assets/previews/medium-screens-view.gif)
+
+### Tablet
+
+![Tablet view](assets/previews/tablet-view.gif)
+
+### Mobile
+
+![Mobile view](assets/previews/mobile-view.gif)
+
+## Highlights
+
+- Multi-step accordion bundle builder
+- Live synchronized review panel
+- Variant-specific quantities
+- Per-step selection counters
+- Save & Restore with localStorage
+- Data-driven catalog served by Express API
+- Shared TypeScript package
+- Responsive across desktop, tablet and mobile
+- Runtime validation with Zod
+- Comprehensive business-logic tests
+
+## Architecture Highlights
+
+- React + TypeScript + Vite
+- Express + TypeScript API
+- pnpm workspaces monorepo
+- React Query
+- Radix UI
+- Context API
+- Zod validation
+- Vitest
+- Shared package between frontend/backend
+
+
+## Table of Contents
+
+- [Quick Start](#quick-start)
+- [What's Implemented](#whats-implemented)
+- [Key Decisions & Tradeoffs](#key-decisions--tradeoffs)
+- [Data & State Shape](#data--state-shape)
+- [Project Structure](#project-structure)
+- [Known Limitations](#known-limitations--what-id-do-next)
+- [Performance Notes](#performance-notes)
+
 ## Quick start
 
 Prerequisites (from `package.json` `engines`): **Node ≥ 18**, **pnpm ≥ 9**
